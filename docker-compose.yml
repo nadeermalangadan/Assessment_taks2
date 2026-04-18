@@ -1,7 +1,9 @@
 version: '3.9'
 services:
   model-api:
-    build: ./services/model-api
+    build:
+      context: .
+      dockerfile: services/model-api/Dockerfile
     ports: ["8000:8000"]
   estimator-api:
     build: ./apps/estimator-api
